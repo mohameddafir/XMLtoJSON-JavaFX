@@ -3,6 +3,10 @@
 A JavaFX desktop application to convert XML files and text to JSON quickly and easily.
 
 ---
+## 🎥 Demo Video
+Click the link below to watch a **short demo of the XML to JSON Converter JavaFX application**:  
+[Watch Demo Video](https://drive.google.com/file/d/1bfklk5MWu8iRbVUXo911Y05DIVy1EPSt/view?usp=sharing)
+
 
 ## Features
 - Convert XML files to JSON
